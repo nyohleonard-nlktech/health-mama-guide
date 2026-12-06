@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/nyohleonard-nlktech/health-mama-guide/main/assets/readme-banner.svg" alt="MamaHealth — Accessible health information · Pregnancy support · Digital inclusion" width="100%" />
+
+[![GitHub](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/nyohleonard-nlktech/health-mama-guide) [![Live app](https://img.shields.io/badge/Live%20App-Open-0E7490?style=flat-square&logo=googlechrome&logoColor=white)](https://mamahealth.nlk-apps.workers.dev/)
+
+</div>
+
 # MamaHealth — Health Mama Guide
 
 A health-information and support web application with separate user journeys for pregnancy and girls' health. The current code includes Supabase authentication, profile-based track selection, and dashboard navigation.
